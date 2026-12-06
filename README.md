@@ -29,5 +29,5 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` is Python 3.13 stdlib only. It writes the formula (928
+`main.py` is Python 3.13 stdlib only. It writes the formula (992
 characters) to `/output/entry.txt`, deterministically.
