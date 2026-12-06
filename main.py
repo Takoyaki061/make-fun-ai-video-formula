@@ -28,12 +28,12 @@ FORMULA = (
     "export 9:16/24fps.\n"
     "CARRY-OVER: last frame of S(n) is first frame of S(n+1); same seed, "
     "sheet, ref \u2014 never re-roll.\n"
-    "S1: Milo walks alone in gentle rain, lantern unlit; cool grey light, "
-    "soft rain.\n"
-    "S2: Lantern lights warm gold, rain turns to sparkles; chime, piano "
-    "enters.\n"
-    "S3: Milo shares the light with friends under one big umbrella; warm "
-    "gold, full piano."
+    "S1: ACTION \"Milo walks alone through gentle rain, lantern unlit\" "
+    "LIGHT grey rain SOUND soft rain.\n"
+    "S2: ACTION \"lantern lights warm gold, rain turns to sparkles\" "
+    "LIGHT gold bloom SOUND chime, piano enters.\n"
+    "S3: ACTION \"Milo shares the light with friends under one umbrella\" "
+    "LIGHT warm gold SOUND full piano."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
